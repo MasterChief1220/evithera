@@ -2,8 +2,8 @@ BEGIN:VCARD
 VERSION:3.0
 N:Reiners;Felix;;;
 FN:Felix Reiners
-ORG:Evithera (in Gründung)
-TITLE:Gründer
+ORG:Evithera
+TITLE:Projekt Evithera
 EMAIL;TYPE=INTERNET,WORK:felix@evithera.de
 URL;TYPE=WORK:https://evithera.de
 URL:https://www.linkedin.com/in/felix-reiners
